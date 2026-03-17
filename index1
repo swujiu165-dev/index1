@@ -1,1 +1,163 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>千葉そごう囲碁教室</title>
+  <meta name="description" content="千葉そごう囲碁教室。入門から有段者まで対応。やさしく学べて、楽しく強くなれる囲碁教室です。">
+  <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
 
+  <header class="header">
+    <div class="container header-inner">
+      <h1 class="logo">千葉そごう囲碁教室</h1>
+      <nav class="nav">
+        <a href="#features">特徴</a>
+        <a href="#teacher">講師紹介</a>
+        <a href="#course">コース</a>
+        <a href="#price">料金</a>
+        <a href="#contact" class="nav-cta">お問い合わせ</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-overlay">
+      <div class="container hero-content">
+        <p class="hero-subtitle">入門から有段者まで対応</p>
+        <h2>楽しく学び、<br>しっかり強くなる囲碁教室</h2>
+        <p class="hero-text">
+          千葉そごう囲碁教室では、はじめての方から上級者まで、
+          それぞれのレベルに合わせて丁寧に指導します。
+        </p>
+        <a href="#contact" class="btn">体験・お問い合わせはこちら</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="features">
+    <div class="container">
+      <div class="section-heading">
+        <p class="section-en">FEATURES</p>
+        <h2>教室の特徴</h2>
+      </div>
+
+      <div class="cards">
+        <div class="card">
+          <h3>入門から有段者まで対応</h3>
+          <p>初心者の方には基礎から、経験者の方には実戦的な内容まで、無理なく力を伸ばせます。</p>
+        </div>
+        <div class="card">
+          <h3>レベル別で学びやすい</h3>
+          <p>入門〜中級教室、上級〜有段者教室に分かれているので、自分に合った内容で安心して受講できます。</p>
+        </div>
+        <div class="card">
+          <h3>プロによる指導碁</h3>
+          <p>松本武久八段による三面打ち指導碁を実施。実戦の中で課題と上達ポイントが見えてきます。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-light" id="teacher">
+    <div class="container teacher-box">
+      <div class="teacher-image">
+        <img src="sogo.jpg" alt="千葉そごう囲碁教室">
+      </div>
+      <div class="teacher-text">
+        <div class="section-heading left">
+          <p class="section-en">TEACHER</p>
+          <h2>講師紹介</h2>
+        </div>
+        <h3>松本武久 八段</h3>
+        <p>
+          上級〜有段者クラスを担当。実戦で役立つ考え方や、
+          一人ひとりの課題に合わせた丁寧な指導を行います。
+        </p>
+        <p>
+          入門〜中級教室は田中インストラクターが担当し、
+          初めての方でも安心して楽しく囲碁を学べます。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="course">
+    <div class="container">
+      <div class="section-heading">
+        <p class="section-en">COURSE</p>
+        <h2>コース案内</h2>
+      </div>
+
+      <div class="course-grid">
+        <div class="course-card">
+          <h3>入門～中級教室</h3>
+          <p class="time">10:15〜13:00</p>
+          <p>担当：田中インストラクター</p>
+          <p>ルールから学びたい方、基礎をしっかり身につけたい方におすすめです。</p>
+        </div>
+
+        <div class="course-card">
+          <h3>上級～有段者教室</h3>
+          <p class="time">14:00〜17:00</p>
+          <p>担当：松本武久 八段</p>
+          <p>大会で勝ちたい方、実戦力を高めたい方に向けたクラスです。</p>
+        </div>
+
+        <div class="course-card">
+          <h3>指導碁（三面打ち）</h3>
+          <p class="time">①10:15〜11:45<br>②11:45〜13:15</p>
+          <p>担当：松本武久 八段</p>
+          <p>対局を通して、自分では気づきにくい弱点や改善点を学べます。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-light" id="price">
+    <div class="container">
+      <div class="section-heading">
+        <p class="section-en">PRICE</p>
+        <h2>料金案内</h2>
+      </div>
+
+      <div class="price-box">
+        <div class="price-item">
+          <h3>通常教室</h3>
+          <p class="price">各 3,300円（税込）</p>
+        </div>
+        <div class="price-item">
+          <h3>指導碁</h3>
+          <p class="price">各 5,500円（税込）</p>
+        </div>
+      </div>
+
+      <p class="schedule-text">開催日：第一日曜日 / 第三土曜日</p>
+    </div>
+  </section>
+
+  <section class="section contact-section" id="contact">
+    <div class="container contact-box">
+      <div class="section-heading">
+        <p class="section-en">CONTACT</p>
+        <h2>お問い合わせ</h2>
+      </div>
+
+      <p class="contact-text">
+        体験参加や受講のお問い合わせは、以下よりご連絡ください。<br>
+        実際の申込みフォームやメールアドレスが決まり次第、ここに追加できます。
+      </p>
+
+      <a href="mailto:example@example.com" class="btn">メールで問い合わせる</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 千葉そごう囲碁教室 All Rights Reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
